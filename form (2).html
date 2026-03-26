@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="">
+        <fieldset>
+            <legend>User Form Details</legend>
+            <label for="na">Name :</label>
+            <input type="text" required multiple placeholder="Name" minlength="3" maxlength="20" id="na"> <br> <br>
+
+            <label for="em">Email :</label>
+            <input type="email" placeholder="Email" id="em"> <br>
+            <br>
+
+            <input type="color"> <br>
+            <br>
+            <input type="password" placeholder="Password"
+                pattern="^(?=.*[0-9])(?=.*[a-z])(?=.*[A-Z])(?=.*[@#$%^&+=])(?=\S+$).{8,20}$"> <br>
+            <br>
+            <input type="datetime-local"> <br>
+            <br>
+            <label for="">Gender : </label>
+            <input type="radio" id="male" name="gender">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender">
+            <label for="female">Female</label>
+
+            <br>
+            <br>
+            <input type="checkbox" id="ch">
+            <label for="ch">I agree Terms And Conditins</label> <br>
+            <br>
+            <input type="file" accept=".pdf,.png,.jpg,.jpeg"> <br>
+            <br>
+            <input type="image" src="https://wallpapercave.com/wp/wp6116095.jpg" width="300px" height="300px"> <br>
+            <input type="number" min="18" max="36">
+
+            <br>
+
+            <input type="range" max="100" value="10"> <br>
+
+            <br>
+            <button type="submit">Submit</button>
+            <input type="submit"> <input type="reset">
+
+            <br>
+            <br>
+            <input type="search" placeholder="Search"> <br>
+            <br>
+            <input type="url" placeholder="URL">
+
+            <select name="" id="">
+                <optgroup label="Non-Veg">
+                    <option value="">Briyani</option>
+                    <option value="">Chicken Gravy</option>
+                    <option value="">Chicken 65</option>
+                </optgroup>
+                <optgroup label="Veg">
+                    <option value="">WhiteRice</option>
+                    <option value="">Sambar</option>
+                    <option value="">Curd</option>
+                </optgroup>
+            </select>
+        </fieldset>
+        <textarea name="" id=""></textarea>
+
+        <input type="text" list="sub" placeholder="Subject">
+
+        <datalist id="sub">
+        <option value="HTML"></option>
+        <option value="css"></option>
+        <option value="js"></option>
+        <option value="React"></option>
+        <option value="Bootstrap"></option>
+        <option value="Node"></option>
+        <option value="Express"></option>
+        </datalist>
+    </form>
+
+</body>
+
+</html>
